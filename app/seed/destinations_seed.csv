@@ -1,0 +1,201 @@
+name,state,region,best_season,year,cost_per_day,popularity_score,safety_score,weather_score
+Agartala,Tripura,Northeast,Winter,2025,1732,66,78,75
+Agra,Uttar Pradesh,North,Winter,2025,1874,40,61,72
+Ahmedabad,Gujarat,West,Winter,2025,3269,72,66,73
+Aizawl,Mizoram,Northeast,Winter,2025,2243,48,61,73
+Ajmer,Rajasthan,North,Winter,2025,2401,46,80,72
+Alibaug,Maharashtra,West,Winter,2025,1992,48,64,82
+Alleppey,Kerala,South,Winter,2025,2768,51,62,79
+Alwar,Rajasthan,North,Winter,2025,2582,45,61,70
+Amritsar,Punjab,North,Winter,2025,2248,59,64,69
+Anandpur Sahib,Punjab,North,Winter,2025,2113,69,69,77
+Anjuna,Goa,West,Winter,2025,3070,73,75,87
+Araku Valley,Andhra Pradesh,South,Winter,2025,2512,41,67,69
+Auli,Uttarakhand,North,Winter,2025,3251,67,82,80
+Aurangabad,Maharashtra,West,Winter,2025,2553,43,72,82
+Auroville,Puducherry,South,Winter,2025,2116,63,62,69
+Ayodhya,Uttar Pradesh,North,Winter,2025,2240,40,74,70
+Badami,Karnataka,South,Winter,2025,2380,42,72,82
+Baga,Goa,West,Winter,2025,3069,79,66,89
+Bandhavgarh,Madhya Pradesh,Central,Winter,2025,1900,56,74,68
+Bastar,Chhattisgarh,Central,Winter,2025,1820,46,69,72
+Bekal,Kerala,South,Winter,2025,2758,53,76,72
+Bengaluru,Karnataka,South,Winter,2025,4015,92,73,77
+Bhagalpur,Bihar,East,Winter,2025,2670,62,62,69
+Bharatpur,Rajasthan,North,Winter,2025,1729,42,80,76
+Bhopal,Madhya Pradesh,Central,Winter,2025,2789,44,76,84
+Bhubaneswar,Odisha,East,Winter,2025,2271,41,65,81
+Bhuj,Gujarat,West,Winter,2025,2032,43,70,69
+Bikaner,Rajasthan,North,Winter,2025,2713,57,72,84
+Bilaspur,Chhattisgarh,Central,Winter,2025,1746,70,74,79
+Bodh Gaya,Bihar,East,Winter,2025,2400,44,75,81
+Calangute,Goa,West,Winter,2025,2665,56,76,88
+Chail,Himachal Pradesh,North,Summer,2025,2834,69,79,82
+Chandigarh,Chandigarh,North,Spring,2025,2088,64,71,81
+Chennai,Tamil Nadu,South,Winter,2025,3773,84,72,73
+Cherrapunji,Meghalaya,Northeast,Autumn,2025,2305,56,62,71
+Chikmagalur,Karnataka,South,Winter,2025,2473,79,71,89
+Chilika Lake,Odisha,East,Winter,2025,2233,42,79,75
+Chitradurga,Karnataka,South,Winter,2025,2048,44,60,72
+Chitrakoot,Uttar Pradesh,North,Winter,2025,2120,47,80,82
+Chittorgarh,Rajasthan,North,Winter,2025,2528,51,61,72
+Coimbatore,Tamil Nadu,South,Winter,2025,2518,58,61,80
+Coorg,Karnataka,South,Winter,2025,3262,59,78,83
+Cuttack,Odisha,East,Winter,2025,1836,48,63,82
+Daman,Dadra and Nagar Haveli and Daman and Diu,West,Winter,2025,3077,60,70,84
+Darjeeling,West Bengal,East,Spring,2025,3092,59,74,79
+Dehradun,Uttarakhand,North,Summer,2025,2694,48,63,74
+Deoghar,Jharkhand,East,Winter,2025,2109,56,75,79
+Dharamshala,Himachal Pradesh,North,Summer,2025,2938,55,72,80
+Dibrugarh,Assam,Northeast,Winter,2025,2788,53,70,82
+Digha,West Bengal,East,Winter,2025,3072,79,65,87
+Dimapur,Nagaland,Northeast,Autumn,2025,2229,52,64,84
+Diu,Dadra and Nagar Haveli and Daman and Diu,West,Winter,2025,3331,71,69,85
+Dwarka,Gujarat,West,Winter,2025,2635,68,77,80
+Faridabad,Haryana,North,Winter,2025,2798,43,71,68
+Fatehpur Sikri,Uttar Pradesh,North,Winter,2025,1852,67,68,75
+Gangtok,Sikkim,Northeast,Spring,2025,3080,80,84,86
+Gaya,Bihar,East,Winter,2025,1780,70,62,78
+Gir National Park,Gujarat,West,Winter,2025,2686,60,72,69
+Gokarna,Karnataka,South,Winter,2025,3481,80,82,87
+Gopalpur,Odisha,East,Winter,2025,2523,61,79,89
+Gulmarg,Jammu and Kashmir,North,Winter,2025,1945,70,66,68
+Guntur,Andhra Pradesh,South,Winter,2025,2139,41,62,81
+Gurugram,Haryana,North,Winter,2025,1909,40,78,72
+Guwahati,Assam,Northeast,Winter,2025,2462,43,77,70
+Gwalior,Madhya Pradesh,Central,Winter,2025,1989,55,79,71
+Hampi,Karnataka,South,Winter,2025,2688,59,79,68
+Haridwar,Uttarakhand,North,Winter,2025,2702,49,76,77
+Havelock Island,Andaman and Nicobar Islands,South,Winter,2025,3086,66,63,80
+Hazaribagh,Jharkhand,East,Winter,2025,2230,46,79,79
+Hyderabad,Telangana,South,Winter,2025,3189,93,78,79
+Imphal,Manipur,Northeast,Winter,2025,1888,63,71,68
+Indore,Madhya Pradesh,Central,Winter,2025,1708,64,64,73
+Itanagar,Arunachal Pradesh,Northeast,Winter,2025,1941,58,69,73
+Jagdalpur,Chhattisgarh,Central,Winter,2025,2044,59,63,83
+Jaipur,Rajasthan,North,Winter,2025,2787,64,66,77
+Jaisalmer,Rajasthan,North,Winter,2025,1775,40,60,84
+Jammu,Jammu and Kashmir,North,Winter,2025,2504,52,78,70
+Jamshedpur,Jharkhand,East,Winter,2025,2190,66,72,75
+Jhansi,Uttar Pradesh,North,Winter,2025,2777,42,75,76
+Jim Corbett,Uttarakhand,North,Winter,2025,2108,49,62,83
+Jodhpur,Rajasthan,North,Winter,2025,2410,65,60,76
+Jorhat,Assam,Northeast,Winter,2025,2628,51,69,75
+Junagadh,Gujarat,West,Winter,2025,2090,42,66,82
+Kalimpong,West Bengal,East,Spring,2025,2484,57,84,85
+Kanchipuram,Tamil Nadu,South,Winter,2025,2006,49,79,72
+Kanyakumari,Tamil Nadu,South,Winter,2025,3041,77,64,80
+Kasol,Himachal Pradesh,North,Summer,2025,3001,76,76,92
+Kavaratti,Lakshadweep,South,Winter,2025,2849,66,75,86
+Kaziranga,Assam,Northeast,Winter,2025,1822,59,66,83
+Kedarnath,Uttarakhand,North,Summer,2025,1735,49,74,70
+Khajuraho,Madhya Pradesh,Central,Winter,2025,1738,67,74,73
+Kochi,Kerala,South,Winter,2025,2653,65,80,72
+Kodaikanal,Tamil Nadu,South,Summer,2025,3081,55,83,85
+Kohima,Nagaland,Northeast,Autumn,2025,2253,64,64,81
+Kolhapur,Maharashtra,West,Winter,2025,2697,45,67,73
+Kolkata,West Bengal,East,Winter,2025,4137,97,76,74
+Kolkata,West Bengal,East,Winter,2026,4108,99,75,72
+Konark,Odisha,East,Winter,2025,1848,48,60,70
+Kovalam,Kerala,South,Winter,2025,3015,57,71,92
+Kufri,Himachal Pradesh,North,Summer,2025,3028,77,75,93
+Kullu,Himachal Pradesh,North,Summer,2025,2781,49,80,70
+Kumarakom,Kerala,South,Winter,2025,2192,64,78,78
+Kurnool,Andhra Pradesh,South,Winter,2025,2569,41,78,71
+Kurukshetra,Haryana,North,Winter,2025,1844,67,66,80
+Lachung,Sikkim,Northeast,Summer,2025,3213,53,76,88
+Leh,Ladakh,North,Summer,2025,1798,48,63,69
+Loktak Lake,Manipur,Northeast,Winter,2025,2392,57,74,82
+Lonavala,Maharashtra,West,Monsoon,2025,2347,42,67,81
+Lucknow,Uttar Pradesh,North,Winter,2025,2438,70,63,80
+Ludhiana,Punjab,North,Winter,2025,2779,62,67,71
+Madurai,Tamil Nadu,South,Winter,2025,2430,45,60,78
+Mahabaleshwar,Maharashtra,West,Monsoon,2025,2449,59,77,80
+Mahabalipuram,Tamil Nadu,South,Winter,2025,2729,60,66,75
+Majuli,Assam,Northeast,Winter,2025,2619,49,79,70
+Manali,Himachal Pradesh,North,Summer,2025,3299,67,83,92
+Mandu,Madhya Pradesh,Central,Winter,2025,1829,54,70,84
+Mangaluru,Karnataka,South,Winter,2025,2108,55,65,81
+Margao,Goa,West,Winter,2025,3279,81,69,80
+Matheran,Maharashtra,West,Monsoon,2025,3183,69,80,87
+Mathura,Uttar Pradesh,North,Winter,2025,2788,61,67,83
+Mawlynnong,Meghalaya,Northeast,Autumn,2025,2168,68,63,70
+McLeod Ganj,Himachal Pradesh,North,Summer,2025,3381,64,72,77
+Mount Abu,Rajasthan,North,Winter,2025,2615,43,80,81
+Mumbai,Maharashtra,West,Winter,2025,4140,84,77,82
+Munnar,Kerala,South,Winter,2025,3271,74,79,81
+Murshidabad,West Bengal,East,Winter,2025,2623,52,69,72
+Mussoorie,Uttarakhand,North,Summer,2025,2573,53,83,78
+Muzaffarpur,Bihar,East,Winter,2025,2634,42,62,76
+Mysuru,Karnataka,South,Winter,2025,1864,47,63,75
+Nagpur,Maharashtra,West,Winter,2025,2016,70,80,79
+Nainital,Uttarakhand,North,Summer,2025,2979,61,88,86
+Nalanda,Bihar,East,Winter,2025,2396,62,71,83
+Nashik,Maharashtra,West,Winter,2025,2114,66,74,72
+Nellore,Andhra Pradesh,South,Winter,2025,2556,42,67,70
+Netarhat,Jharkhand,East,Winter,2025,1759,40,68,83
+New Delhi,Delhi,North,Winter,2025,3952,78,74,76
+Nubra Valley,Ladakh,North,Summer,2025,2284,60,64,75
+Old Delhi,Delhi,North,Winter,2025,3347,93,72,66
+Ooty,Tamil Nadu,South,Summer,2025,2370,83,77,83
+Orchha,Madhya Pradesh,Central,Winter,2025,2208,46,68,69
+Pachmarhi,Madhya Pradesh,Central,Winter,2025,2688,65,63,69
+Pahalgam,Jammu and Kashmir,North,Summer,2025,2293,48,71,70
+Panaji,Goa,West,Winter,2025,3007,63,74,91
+Panchgani,Maharashtra,West,Monsoon,2025,3162,59,79,87
+Pangong Lake,Ladakh,North,Summer,2025,2244,53,76,78
+Panipat,Haryana,North,Winter,2025,2004,60,68,79
+Patiala,Punjab,North,Winter,2025,2030,48,61,73
+Patna,Bihar,East,Winter,2025,1941,56,73,73
+Pelling,Sikkim,Northeast,Spring,2025,2796,75,77,78
+Port Blair,Andaman and Nicobar Islands,South,Winter,2025,3341,65,81,80
+Prayagraj,Uttar Pradesh,North,Winter,2025,2730,68,77,70
+Puducherry,Puducherry,South,Winter,2025,1759,65,80,80
+Pune,Maharashtra,West,Winter,2025,3607,89,78,74
+Puri,Odisha,East,Winter,2025,3512,73,72,78
+Pushkar,Rajasthan,North,Winter,2025,2088,56,75,75
+Raipur,Chhattisgarh,Central,Winter,2025,2282,62,72,79
+Rajahmundry,Andhra Pradesh,South,Winter,2025,2157,60,80,69
+Rajgir,Bihar,East,Winter,2025,2334,60,78,82
+Rajkot,Gujarat,West,Winter,2025,2558,57,71,78
+Rameswaram,Tamil Nadu,South,Winter,2025,3533,75,62,78
+Ranchi,Jharkhand,East,Winter,2025,2375,60,67,74
+Rann of Kutch,Gujarat,West,Winter,2025,1957,62,76,69
+Ranthambore,Rajasthan,North,Winter,2025,2330,62,66,75
+Rishikesh,Uttarakhand,North,Spring,2025,2106,42,79,72
+Sanchi,Madhya Pradesh,Central,Winter,2025,2748,46,68,82
+Sarnath,Uttar Pradesh,North,Winter,2025,2681,69,69,69
+Shantiniketan,West Bengal,East,Winter,2025,1750,45,60,83
+Shillong,Meghalaya,Northeast,Autumn,2025,1737,52,70,84
+Shimla,Himachal Pradesh,North,Summer,2025,3045,68,71,80
+Shirdi,Maharashtra,West,Winter,2025,2149,63,63,80
+Silchar,Assam,Northeast,Winter,2025,2068,62,67,70
+Siliguri,West Bengal,East,Winter,2025,2173,55,75,80
+Silvassa,Dadra and Nagar Haveli and Daman and Diu,West,Winter,2025,2689,57,72,71
+Somnath,Gujarat,West,Winter,2025,2515,52,72,71
+Sonmarg,Jammu and Kashmir,North,Summer,2025,2438,69,73,76
+Spiti Valley,Himachal Pradesh,North,Summer,2025,2630,69,68,83
+Srinagar,Jammu and Kashmir,North,Summer,2025,2364,64,70,80
+Sundarbans,West Bengal,East,Winter,2025,2436,44,79,84
+Surat,Gujarat,West,Winter,2025,2177,40,75,73
+Tawang,Arunachal Pradesh,Northeast,Summer,2025,1972,49,73,72
+Tezpur,Assam,Northeast,Winter,2025,2314,56,75,78
+Thekkady,Kerala,South,Winter,2025,2778,63,64,81
+Thiruvananthapuram,Kerala,South,Winter,2025,1824,69,71,82
+Tiruchirappalli,Tamil Nadu,South,Winter,2025,1746,49,69,75
+Tirupati,Andhra Pradesh,South,Winter,2025,2448,58,61,84
+Tiruvannamalai,Tamil Nadu,South,Winter,2025,2497,64,70,83
+Udaipur,Rajasthan,North,Winter,2025,2612,56,65,76
+Udupi,Karnataka,South,Winter,2025,2522,63,62,73
+Ujjain,Madhya Pradesh,Central,Winter,2025,1826,50,76,84
+Vadodara,Gujarat,West,Winter,2025,2238,49,60,72
+Varanasi,Uttar Pradesh,North,Winter,2025,2624,57,61,68
+Varkala,Kerala,South,Winter,2025,3031,68,75,80
+Vellore,Tamil Nadu,South,Winter,2025,1873,58,76,72
+Vijayawada,Andhra Pradesh,South,Winter,2025,1798,42,77,71
+Visakhapatnam,Andhra Pradesh,South,Winter,2025,2363,70,64,80
+Vrindavan,Uttar Pradesh,North,Winter,2025,2711,67,72,70
+Warangal,Telangana,South,Winter,2025,2735,44,76,84
+Wayanad,Kerala,South,Winter,2025,2698,79,74,77
+Yumthang Valley,Sikkim,Northeast,Summer,2025,3240,58,73,85
+Ziro,Arunachal Pradesh,Northeast,Autumn,2025,1911,58,78,74
