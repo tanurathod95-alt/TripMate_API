@@ -2,12 +2,19 @@ from fastapi import APIRouter,Depends,HTTPException
 from sqlmodel import Session,select
 from app.database import get_session
 from app.models.destinations import Destination,DestinationMetric
+from app.seed.seed_runner import run_seed
 
 router = APIRouter(prefix="/destinations", tags=["Destinations"])
 
 @router.get("/")
 def list_destinations(session:Session=Depends(get_session)):
-    return session.exec(select(Destination)).all()
+    destination= session.exec(select(Destination)).all()
+
+    if len(destination)==0:
+        run_seed()
+        destination= session.exec(select(Destination)).all()
+    return destination
+
 
 @router.get("/{destination_id}")
 def get_destination(destination_id: int,session:Session=Depends(get_session)):
