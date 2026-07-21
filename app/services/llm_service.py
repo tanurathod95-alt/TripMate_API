@@ -1,6 +1,6 @@
 from google import genai
 import os
-client = genai.Client(api_key=os.getenv("GEMINI_KEY"))
+client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
 async def generate_itinerary(destination_data: dict, num_days: int, preferences: str):
     prompt = f"""
     Plan a {num_days}-day trip itinerary for this destination.
