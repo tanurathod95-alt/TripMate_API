@@ -1,9 +1,12 @@
-from fastapi import APIRouter
+from fastapi import APIRouter,Depends
+from sqlmodel import Session
+from app.database import get_session
+from app.services.trending_service import get_overall_trending
 router = APIRouter(prefix="/trending", tags=["Trending"])
 
 @router.get("/")
-def overall_trending():
-    return {"message": "overall trending destinations - TODO"}
+def overall_trending(session:Session=Depends(get_session)):
+    return get_overall_trending(session)
 
 @router.get("/region/{region}")
 def region_trending(region: str):
