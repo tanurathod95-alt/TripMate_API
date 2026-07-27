@@ -10,4 +10,4 @@ class Trip(SQLModel,table=True):
     end_date:date
     budget:float
     ai_itinerary:Optional[str]=None
-    created_at:datetime=Field(default_factory=datetime)
+    created_at:datetime=Field(default_factory=datetime.utcnow)

@@ -6,6 +6,7 @@ class User(SQLModel,table=True):
     email:str=Field(unique=True)
     password:str
     name:str
+    is_admin:bool=Field(default=True)
 
 
     

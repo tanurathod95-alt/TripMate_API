@@ -4,6 +4,7 @@ from sqlalchemy.exc import OperationalError
 from app.database import engine
 from app.routers import destinations,auth,trending,ai,trips
 from app.middlewares.logging_middleware import log_requests
+from app.routers import destinations,auth,trending,ai,trips
 app=FastAPI()
 
 @app.on_event("startup")

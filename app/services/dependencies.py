@@ -20,3 +20,8 @@ def get_current_user(token:str=Depends(oauth2_scheme),session:Session=Depends(ge
     if not user:
         raise HTTPException(tatus_code=401,detail="User not found")
     return user
+
+def require_admin(current_user:User=Depends(get_current_user)):
+    if not current_user.is_admin:
+        raise HTTPException(status_code=403,detail="Admin Acess Required")
+    return current_user
